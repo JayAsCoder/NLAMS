@@ -1,0 +1,20 @@
+.gis-map { isolation: isolate; }
+.map-scene {
+  position: absolute;
+  inset: 0;
+  transform-origin: center;
+  transition: transform 180ms ease-out;
+}
+.map-toolbar { z-index: 8; }
+.map-toolbar > div { display: flex; align-items: flex-start; }
+.map-toolbar output {
+  display: block;
+  min-width: 38px;
+  border: 1px solid #c7d6d6;
+  background: #fff;
+  color: #45636c;
+  padding: 6px 4px;
+  font-size: 9px;
+  line-height: 13px;
+  text-align: center;
+}

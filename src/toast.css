@@ -1,0 +1,24 @@
+.toast {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 40;
+  display: flex;
+  max-width: min(440px, calc(100vw - 32px));
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #a8cfb0;
+  border-radius: 4px;
+  background: #f4fbf1;
+  box-shadow: 0 10px 30px #2345542b;
+  color: #235d35;
+  padding: 12px 15px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.toast .icon { color: #2d7d46; }
+
+@media (max-width: 620px) {
+  .toast { right: 12px; bottom: 12px; font-size: 11px; }
+}
